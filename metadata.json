@@ -1,0 +1,8 @@
+{
+  "name": "Сценариум",
+  "description": "Студия для написания игровых сценариев: редактор сцен и ветвящихся диалогов, интерактивная карта сюжета, база персонажей, переменные мира, плейтест и экспорт в Ren'Py, Markdown и JSON.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
